@@ -6,6 +6,8 @@
 
 <img src="preview.png" width="340" alt="湖畔店房态表，301 第二晚已有预订，建议改选 302">
 
+[在线试排两晚](https://www.shoubianjiudian.com/tool/room-board/)。先看 301 第二晚，再换到 302。网页和组件用同一组模拟房态。
+
 ## 跑起来看
 
 用 HBuilderX 导入解压后的项目，选择「运行到浏览器」。数据在本地，不需要登录或接接口。打开后从设备当天开始显示七天。
