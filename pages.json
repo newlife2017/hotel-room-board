@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "手机房态表",
+        "navigationBarBackgroundColor": "#103d42",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}

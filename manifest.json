@@ -1,0 +1,10 @@
+{
+  "name": "手机房态表",
+  "description": "酒店按房号逐晚排房的本地示例",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "vueVersion": "3",
+  "uniStatistics": { "enable": false },
+  "mp-weixin": { "usingComponents": true },
+  "h5": { "router": { "mode": "hash" } }
+}
